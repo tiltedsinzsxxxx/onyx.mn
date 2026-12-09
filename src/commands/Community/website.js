@@ -8,27 +8,40 @@ function buildWebsiteEmbed() {
     .setColor(fragmnConfig.accentColor)
     .setTitle('🌐 ONYX.MN — АЛБАН ЁСНЫ ВЭБСАЙТ')
     .setURL(WEBSITE_URL)
-    .setDescription(
-      'ONYX.MN-ийн албан ёсны вебсайтаар зочлоорой.\n\n' +
-      '**Вебсайтын хэсгүүд**\n' +
-      '• Play\n' +
-      '• Skin Changer\n' +
-      '• Shop\n' +
-      '• Clans\n' +
-      '• Leaderboard\n' +
-      '• Matches\n' +
-      '• Staff\n' +
-      '• Fair play\n' +
-      '• Guide\n' +
-      '• Terms of Service\n' +
-      '• Admin\n' +
-      '• Discord'
+    .setDescription('ONYX.MN вебсайтын үндсэн хэсгүүд болон хэрэгтэй холбоосууд.')
+    .addFields(
+      {
+        name: '🎮 Player',
+        value: [
+          '[My profile](https://onyx.mn/me)',
+          '[Rank](https://onyx.mn/leaderboard)',
+          '[Skin changer](https://onyx.mn/skins)',
+          '[Clan](https://onyx.mn/clans)',
+          '[Ban list](https://onyx.mn/bans)',
+        ].join('\\n'),
+        inline: true,
+      },
+      {
+        name: '🌐 Community',
+        value: [
+          '[News](https://onyx.mn/news)',
+          '[Cases](https://onyx.mn/cases)',
+          '[Staff](https://onyx.mn/rules#staff)',
+          '[Content Creator болох](https://onyx.mn/apply?k=creator)',
+        ].join('\\n'),
+        inline: true,
+      },
+      {
+        name: '🛟 Support',
+        value: [
+          '[Ticket, report, appeal](https://onyx.mn/support)',
+          '[FAQ](https://onyx.mn/rules#faq)',
+          '[Rules](https://onyx.mn/rules)',
+          '[Staff apply](https://onyx.mn/apply)',
+        ].join('\\n'),
+        inline: true,
+      },
     )
-    .addFields({
-      name: '🔗 Албан ёсны вебсайт',
-      value: '[https://onyx.mn](https://onyx.mn)',
-      inline: false,
-    })
     .setFooter({ text: 'ONYX.MN • Албан ёсны вебсайт' })
     .setTimestamp();
 }
